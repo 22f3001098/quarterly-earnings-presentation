@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quarterly Earnings — Reveal.js Presentation</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js@4.4.0/dist/reveal.css" />
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js@4.4.0/dist/theme/solarized.css" />
+  <link rel="stylesheet" href="https://unpkg.com/highlight.js@11.8.0/styles/default.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css" />
+</head>
+<body>
+<div class="reveal"><div class="slides">
+
+<section>
+  <h1>Quarterly Earnings Report — Q4</h1>
+  <p>22f3001098@ds.study.iitm.ac.in</p>
+  <aside class="notes">Opening notes.</aside>
+</section>
+
+<section data-markdown>
+<script type="text/template">
+## Executive Summary
+- Revenue +6.2%
+- Expenses down
+</script>
+</section>
+
+<section>
+  <h2>KPI</h2>
+  <ul>
+    <li class="fragment">Revenue</li>
+    <li class="fragment">Income</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Code Sample</h2>
+<pre><code class="language-python">def fv(p,r,n): return p*(1+r)**n</code></pre>
+</section>
+
+<section>
+  <h2>Math</h2>
+  <p>Future Value: \( FV = PV(1+r)^n \)</p>
+</section>
+
+</div></div>
+
+<script src="https://unpkg.com/reveal.js@4.4.0/dist/reveal.js"></script>
+<script src="https://unpkg.com/reveal.js@4.4.0/plugin/markdown/markdown.js"></script>
+<script src="https://unpkg.com/reveal.js@4.4.0/plugin/highlight/highlight.js"></script>
+<script src="https://unpkg.com/reveal.js@4.4.0/plugin/math/math.js"></script>
+<script>
+  Reveal.initialize({
+    hash: true,
+    plugins: [ RevealMarkdown, RevealHighlight, RevealMath.KaTeX ]
+  });
+</script>
+</body>
+</html>
